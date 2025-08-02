@@ -1,0 +1,101 @@
+OrderID,Date,Restaurant,FoodItem,Category,Quantity,Price,Customer,City
+3001,2024-06-03,A2B,Veg Biryani,Biryani,5,200,Anitha,
+3002,2024-05-02,Ibaco,Parotta,Bread,1,20,Deepa,Madurai
+3003,2024-03-05,Ibaco,Idli,Breakfast,1,30,Deepa,Salem
+3004,2024-02-20,Saravana Bhavan,Chicken Biryani,Biryani,1,250,Suresh,Salem
+3005,2024-04-13,Domino's,Cold Coffee,Beverage,1,90,Priya,Coimbatore
+3006,2024-05-15,Domino's,Falooda,Dessert,3,120,Karthik,Coimbatore
+3007,2024-02-01,Domino's,Parotta,Bread,2,20,Meena,Coimbatore
+3008,2024-03-02,Domino's,Chicken Biryani,Biryani,3,250,Manoj,Trichy
+3009,2024-03-06,SS Hyderabad,Idli,Breakfast,3,30,Anitha,Salem
+3010,2024-05-06,Ibaco,Idli,breakfast,4,30,Praveen,Chennai
+3011,2024-04-16,Saravana Bhavan,Chicken Pizza,Pizza,2,350,Ravi,Madurai
+3012,2024-03-27,Ibaco,Soft Drink,Beverage,2,60,Meena,Chennai
+3013,2024-02-09,Anjappar,Dosa,Breakfast,5,50,Praveen,Coimbatore
+3014,2024-01-18,SS Hyderabad,Cold Coffee,Beverage,5,90,Anitha,Salem
+3015,2024-05-07,Domino's,Falooda,Dessert,2,120,Suresh,Salem
+3016,2024-06-25,Anjappar,Veg Biryani,Biryani,1,200,Meena,
+3017,2024-04-11,SS Hyderabad,Falooda,Dessert,1,120,Lakshmi,Salem
+3018,2024-05-21,Ibaco,Idli,Breakfast,5,30,Anitha,Coimbatore
+3019,2024-02-28,KFC,Idli,Breakfast,2,30,Suresh,Trichy
+3020,2024-02-20,Domino's,Parotta,Bread,1,20,Priya,Coimbatore
+3021,2024-03-19,Domino's,Falooda,Dessert,3,120,Ravi,Trichy
+3022,2024-06-10,A2B,Idli,Breakfast,2,30,Ravi,Chennai
+3023,2024-05-14,Saravana Bhavan,Dosa,Breakfast,2,50,Priya,Salem
+3024,2024-05-29,Ibaco,Idli,Breakfast,5,30,Suresh,Salem
+3025,2024-02-27,Saravana Bhavan,Veg Pizza,Pizza,3,300,Priya,
+3026,2024-05-10,KFC,Chicken Pizza,pizza,4,350,Lakshmi,Madurai
+3027,2024-03-25,SS Hyderabad,Veg Biryani,Biryani,2,200,Deepa,Trichy
+3028,2024-06-06,A2B,Ice Cream,Dessert,2,100,Suresh,Trichy
+3029,2024-05-06,Anjappar,Paneer Butter Masala,Curry,1,180,Deepa,Trichy
+3030,2024-02-14,Ibaco,Chicken Pizza,Pizza,4,350,Karthik,Chennai
+3031,2024-06-22,Saravana Bhavan,Cold Coffee,Beverage,1,90,Suresh,Salem
+3032,2024-02-17,A2B,Idli,Breakfast,2,30,Meena,Salem
+3033,2024-06-12,KFC,Chicken Pizza,Pizza,5,350,Anitha,Chennai
+3034,2024-03-16,A2B,Paneer Butter Masala,Curry,5,180,Praveen,Trichy
+3035,2024-04-04,A2B,Parotta,Bread,3,20,Priya,Salem
+3036,2024-01-21,Saravana Bhavan,Ice Cream,Dessert,3,100,Manoj,Salem
+3037,2024-02-12,Domino's,Cold Coffee,Beverage,4,90,Priya,Coimbatore
+3038,2024-06-15,KFC,Dosa,Breakfast,1,50,Lakshmi,Coimbatore
+3039,2024-06-19,Domino's,Veg Biryani,Biryani,1,200,Suresh,
+3040,2024-06-02,Ibaco,Chicken Pizza,Pizza,5,350,Lakshmi,Salem
+3041,2024-02-08,SS Hyderabad,Ice Cream,Dessert,5,100,Lakshmi,Trichy
+3042,2024-06-14,Domino's,Paneer Butter Masala,Curry,4,180,Priya,Trichy
+3043,2024-01-18,Saravana Bhavan,Chicken Biryani,Biryani,5,250,Ravi,
+3044,2024-05-10,Domino's,Chicken Biryani,biryani,5,250,Suresh,Trichy
+3045,2024-01-07,Ibaco,Ice Cream,Dessert,3,100,Suresh,Madurai
+3046,2024-05-09,Saravana Bhavan,Ice Cream,Dessert,1,100,Manoj,Trichy
+3047,2024-02-19,A2B,Soft Drink,Beverage,3,60,,Trichy
+3048,2024-03-25,Anjappar,Ice Cream,Dessert,4,100,Meena,Madurai
+3049,2024-01-29,Saravana Bhavan,Idli,Breakfast,1,30,Ravi,Chennai
+3050,2024-06-25,Saravana Bhavan,Dosa,Breakfast,5,50,Suresh,Chennai
+3051,2024-04-18,Saravana Bhavan,Ice Cream,Dessert,4,100,Lakshmi,Trichy
+3052,2024-05-03,Anjappar,Paneer Butter Masala,Curry,4,180,Praveen,Coimbatore
+3053,2024-06-27,Ibaco,Chicken Pizza,Pizza,3,350,Suresh,Trichy
+3054,2024-04-20,A2B,Parotta,Bread,1,20,Suresh,Chennai
+3055,2024-02-23,A2B,Paneer Butter Masala,Curry,3,180,Meena,Trichy
+3056,2024-02-11,Anjappar,Cold Coffee,Beverage,5,90,Karthik,Madurai
+3057,2024-05-08,Anjappar,Veg Biryani,Biryani,5,200,Priya,Chennai
+3058,2024-05-06,Saravana Bhavan,Chicken Pizza,Pizza,4,350,Anitha,
+3059,2024-03-17,Domino's,Veg Pizza,Pizza,4,300,Suresh,Trichy
+3060,2024-04-18,Domino's,Dosa,Breakfast,2,50,Praveen,Chennai
+3061,2024-03-19,Ibaco,Paneer Butter Masala,Curry,5,180,Deepa,Salem
+3062,2024-04-24,SS Hyderabad,Chicken Biryani,Biryani,5,-250,Deepa,Madurai
+3063,2024-04-06,Ibaco,Chicken Biryani,Biryani,5,250,Suresh,Salem
+3064,2024-03-03,A2B,Dosa,Breakfast,5,50,Manoj,Chennai
+3065,2024-06-15,A2B,Veg Pizza,Pizza,5,300,Ravi,Chennai
+3066,2024-01-04,KFC,Chicken Biryani,Biryani,5,250,Praveen,Chennai
+3067,2024-02-11,KFC,Cold Coffee,Beverage,2,90,Manoj,Salem
+3068,2024-03-21,Saravana Bhavan,Veg Pizza,Pizza,5,300,Ravi,Trichy
+3069,2024-05-07,Domino's,Chicken Biryani,Biryani,3,250,Praveen,Chennai
+3070,2024-05-23,KFC,Veg Pizza,Pizza,3,300,Praveen,Chennai
+3071,2024-05-28,KFC,Veg Biryani,Biryani,4,200,Manoj,Salem
+3072,2024-06-28,A2B,Dosa,Breakfast,5,50,Manoj,Madurai
+3073,2024-04-07,Domino's,Chicken Pizza,Pizza,5,350,Priya,Trichy
+3074,2024-03-23,Ibaco,Chicken Biryani,Biryani,2,250,Priya,Madurai
+3075,2024-05-22,Saravana Bhavan,Paneer Butter Masala,Curry,3,-180,Praveen,
+3076,2024-01-04,Saravana Bhavan,Cold Coffee,Beverage,3,90,Praveen,Chennai
+3077,2024-05-26,Ibaco,Veg Biryani,Biryani,3,200,Manoj,Salem
+3078,2024-03-07,Domino's,Cold Coffee,Beverage,1,90,Deepa,Madurai
+3079,2024-02-13,KFC,Soft Drink,Beverage,4,60,Deepa,Trichy
+3080,2024-02-05,Saravana Bhavan,Chicken Biryani,Biryani,1,250,Lakshmi,Coimbatore
+3081,2024-03-19,Ibaco,Dosa,Breakfast,2,50,Manoj,Madurai
+3082,2024-04-10,Domino's,Parotta,Bread,2,20,Deepa,Trichy
+3083,2024-05-23,Anjappar,Chicken Biryani,Biryani,5,250,Karthik,Coimbatore
+3084,2024-01-17,Anjappar,Cold Coffee,Beverage,3,90,Karthik,Coimbatore
+3085,2024-06-12,A2B,Ice Cream,Dessert,4,100,Karthik,Madurai
+3086,2024-02-21,SS Hyderabad,Paneer Butter Masala,curry,5,180,,Trichy
+3087,2024-01-06,A2B,Veg Pizza,pizza,1,-300,Ravi,Madurai
+3088,2024-04-12,KFC,Veg Pizza,Pizza,2,300,Ravi,Madurai
+3089,2024-05-22,Domino's,Ice Cream,Dessert,5,100,Suresh,Trichy
+3090,2024-02-08,KFC,Falooda,Dessert,2,120,Karthik,Chennai
+3091,2024-06-08,KFC,Cold Coffee,Beverage,3,90,Suresh,Salem
+3092,2024-05-18,A2B,Ice Cream,Dessert,1,100,,Trichy
+3093,2024-01-11,SS Hyderabad,Veg Pizza,Pizza,2,300,Meena,Salem
+3094,2024-04-15,Anjappar,Paneer Butter Masala,Curry,1,180,Praveen,Trichy
+3095,2024-01-26,A2B,Veg Pizza,Pizza,5,300,Ravi,
+3096,2024-02-12,Ibaco,Veg Pizza,Pizza,5,300,Anitha,Chennai
+3097,2024-05-21,Anjappar,Paneer Butter Masala,Curry,4,180,Karthik,Trichy
+3098,2024-03-29,SS Hyderabad,Dosa,Breakfast,2,50,Karthik,Coimbatore
+3099,2024-01-30,Anjappar,Paneer Butter Masala,Curry,4,180,Lakshmi,Coimbatore
+3100,2024-04-03,Domino's,Soft Drink,Beverage,4,60,,Madurai
